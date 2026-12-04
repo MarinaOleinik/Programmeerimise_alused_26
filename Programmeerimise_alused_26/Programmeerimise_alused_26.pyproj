@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>f22934f3-5fcb-41bd-a2e6-ecd32f8c23f9</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Töö_3_3_hindele 5.py</StartupFile>
+    <StartupFile>Teema_4_List.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -24,6 +24,7 @@
     <Compile Include="Teema_1_Lin_programmid.py" />
     <Compile Include="Teema_2_Valikud.py" />
     <Compile Include="Teema_3_Kordused.py" />
+    <Compile Include="Teema_4_List.py" />
     <Compile Include="Too_1_1.py" />
     <Compile Include="Too_1_3.py" />
     <Compile Include="Töö_2_1.py" />
